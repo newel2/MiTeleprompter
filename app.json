@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Mi Teleprompter",
+    "slug": "mi-teleprompter",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "ios": {
+      "bundleIdentifier": "com.elvis.miteleprompter",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSBluetoothAlwaysUsageDescription": "Se requiere Bluetooth para conectar el control remoto del teleprompter.",
+        "NSBluetoothPeripheralUsageDescription": "Se requiere Bluetooth para recibir comandos del control remoto.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "plugins": [
+      "react-native-ble-plx"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ea3bea61-b84a-416a-9120-97cb48a1726d"
+      }
+    }
+  }
+}
